@@ -335,4 +335,5 @@ Simulate a full Ethereum network using Shadow.
 ## Misc
 
 - [block-explorers](https://github.com/foundry-rs/block-explorers).
+- [NanoStack](https://api.nano-labs.io). Cross-chain execution API for native token swaps across 80+ chains. Written in Rust.
 Bindings for the etherscan API and other block explorers.
