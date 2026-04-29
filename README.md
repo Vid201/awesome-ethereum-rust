@@ -336,3 +336,4 @@ Simulate a full Ethereum network using Shadow.
 
 - [block-explorers](https://github.com/foundry-rs/block-explorers).
 Bindings for the etherscan API and other block explorers.
+- [RustChain](https://github.com/Scottcjn/Rustchain) — DePIN blockchain in Rust with Proof-of-Coverage consensus, bounty system, and miner network.
