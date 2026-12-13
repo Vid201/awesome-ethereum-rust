@@ -44,6 +44,8 @@ Ethereum execution client - deprecated.
 Ranger is an ethereum p2p client capable of interacting with peers without a full node.
 - [ethrex](https://github.com/lambdaclass/ethrex).
 Lambda Ethereum Rust Execution client.
+- [holosol-iaas](https://github.com/staccDOTsol/holosol-iaas).
+Pure-Rust Axum HTTP 402 (x402 v2) multi-chain RPC gateway (`holo-gw`) and E8 holographic self-healing EVM archive (`holo-evm-archive`) serving 13 synced EVM networks plus Solana and Streamable HTTP MCP.
 
 ## Beam Chain
 - [ream](https://github.com/ReamLabs/ream).
